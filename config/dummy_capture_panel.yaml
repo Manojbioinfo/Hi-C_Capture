@@ -1,0 +1,14 @@
+# Teaching-only capture panel. IDs, intervals, and annotations are fabricated.
+panel_name: AML_SYNTHETIC_DEMO_PANEL
+organism: fictional_placeholder
+assembly: dummy_build_not_a_reference
+purpose: teaching_table_joins_only
+synthetic: true
+coordinate_convention: 0-based half-open placeholder intervals
+baits:
+  - {bait_id: BAIT_D001, region_id: REG_D001, chromosome: chrD1, start: 100000, end: 100500, target_gene_id: GENE_D001}
+  - {bait_id: BAIT_D002, region_id: REG_D002, chromosome: chrD1, start: 220000, end: 220500, target_gene_id: GENE_D002}
+  - {bait_id: BAIT_D003, region_id: REG_D003, chromosome: chrD2, start: 310000, end: 310500, target_gene_id: GENE_D003}
+  - {bait_id: BAIT_D004, region_id: REG_D004, chromosome: chrD3, start: 440000, end: 440500, target_gene_id: GENE_D004}
+  - {bait_id: BAIT_D005, region_id: REG_D005, chromosome: chrD4, start: 570000, end: 570500, target_gene_id: GENE_D005}
+  - {bait_id: BAIT_D006, region_id: REG_D006, chromosome: chrD5, start: 680000, end: 680500, target_gene_id: GENE_D006}

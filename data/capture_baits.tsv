@@ -1,0 +1,7 @@
+bait_id	region_id	chromosome	start	end	target_gene_id	synthetic_note
+BAIT_D001	REG_D001	chrD1	100000	100500	GENE_D001	fabricated_placeholder
+BAIT_D002	REG_D002	chrD1	220000	220500	GENE_D002	fabricated_placeholder
+BAIT_D003	REG_D003	chrD2	310000	310500	GENE_D003	fabricated_placeholder
+BAIT_D004	REG_D004	chrD3	440000	440500	GENE_D004	fabricated_placeholder
+BAIT_D005	REG_D005	chrD4	570000	570500	GENE_D005	fabricated_placeholder
+BAIT_D006	REG_D006	chrD5	680000	680500	GENE_D006	fabricated_placeholder

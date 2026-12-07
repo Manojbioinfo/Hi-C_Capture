@@ -1,0 +1,9 @@
+sample_id,demo_group,demo_batch,data_status
+AML_SYN_001,GROUP_A,BATCH_1,synthetic_only
+AML_SYN_002,GROUP_B,BATCH_1,synthetic_only
+AML_SYN_003,GROUP_A,BATCH_1,synthetic_only
+AML_SYN_004,GROUP_B,BATCH_1,synthetic_only
+AML_SYN_005,GROUP_A,BATCH_2,synthetic_only
+AML_SYN_006,GROUP_B,BATCH_2,synthetic_only
+AML_SYN_007,GROUP_A,BATCH_2,synthetic_only
+AML_SYN_008,GROUP_B,BATCH_2,synthetic_only
